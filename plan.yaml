@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-perf-audit
 title: Web Performance Audit with CWV Verdicts
 description: >-
